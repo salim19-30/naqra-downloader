@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: naqra-downloader
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: PORT
+        value: 8000
