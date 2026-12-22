@@ -29,3 +29,10 @@ chmod +x start.sh
 docker build -t naqra-downloader .
 docker run -p 8000:8000 naqra-downloader
 ```
+
+## النشر على Render بنقرة واحدة
+
+يمكنك نشر الموقع مباشرةً على خطة Render المجانية عبر Docker باستخدام ملف `render.yaml`:
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/salim19-30/naqra-downloader)
+
